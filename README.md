@@ -3,7 +3,8 @@
 Film Studio is an iPhone camera app for taking and importing photos with film-inspired looks.
 
 - To use the camera, allow camera access when iOS prompts you. You can change this permission in Settings.
-- To edit an existing photo, tap Recent in Film Studio and use the system photo picker.
+- To edit an existing photo, tap Photos in Film Studio (called Recent in version 1.0) and use the system photo picker.
+- To make a contact sheet, tap Rolls, load a roll, add up to 24 frames, and tap Finish roll.
 - To save an image, allow Film Studio to add photos when prompted. The app saves a separate copy.
 
 For help or to report a problem, [open a support issue](https://github.com/team-viewro/filmstudio-support/issues/new). Include your iPhone model, iOS version, and steps to reproduce. Issues are public, so avoid including private photos or personal information.
@@ -23,7 +24,7 @@ For help or to report a problem, [open a support issue](https://github.com/team-
 
 | 파일 | 내용 |
 |---|---|
-| `README.md` | 지원 안내 (카메라 권한, Recent를 통한 기존 사진 편집, 사진 저장 권한, 문의 방법) + 이 관리자용 안내 |
+| `README.md` | 지원 안내 (카메라 권한, Photos를 통한 기존 사진 편집, 사진 저장 권한, 문의 방법) + 이 관리자용 안내 |
 | `PRIVACY.md` | 개인정보 처리방침 (시행일 2026-12-05) |
 
 `PRIVACY.md` 요약:
@@ -34,10 +35,10 @@ For help or to report a problem, [open a support issue](https://github.com/team-
 
 ### 호스팅
 
-GitHub Pages는 설정되어 있지 않습니다. 공개 저장소의 GitHub 페이지(README, `PRIVACY.md` 렌더링)를 그대로 지원 URL / 개인정보 처리방침 URL로 사용하는 구조입니다. 문의는 GitHub Issues로 받습니다.
+소개 페이지(`index.html`, `ko/index.html`)는 GitHub Pages로 https://team-viewro.github.io/filmstudio-support/ 에 공개합니다. 공개 저장소의 GitHub 페이지(README, `PRIVACY.md` 렌더링)를 그대로 지원 URL / 개인정보 처리방침 URL로 사용하는 구조입니다. 문의는 GitHub Issues로 받습니다.
 
 ### 수정 및 배포
 
 - `README.md` 상단 영어 본문 또는 `PRIVACY.md`를 수정해 `main` 브랜치에 커밋/푸시하면 바로 반영됩니다. 별도 빌드는 없습니다.
 - 앱의 권한 사용이나 데이터 처리 방식이 바뀌면 `PRIVACY.md` 내용과 시행일(`Effective ...`)을 함께 갱신하세요.
-- 앱 화면 이름(예: Recent)이 바뀌면 상단 지원 안내도 맞춰 주세요.
+- 앱 화면 이름(예: Photos)이 바뀌면 상단 지원 안내도 맞춰 주세요.
